@@ -1,6 +1,6 @@
 cask "fswitcher" do
-  version "1.1.1"
-  sha256 "67b6dd4046d3c258a7654ba9c34698f28efe6b93234b1b27e13a7b640f54d4b4"
+  version "1.1.2"
+  sha256 "84406a2e91507c53e4de992982d9a0f85db213a980f0107950dbfea5e8616201"
 
   url "https://fswitcher.app/releases/fswitcher-#{version}.dmg"
   name "FSwitcher"
